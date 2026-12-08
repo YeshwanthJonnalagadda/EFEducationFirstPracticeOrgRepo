@@ -1,0 +1,13 @@
+.quote-container {
+    Margin: 10px;
+    padding: 10px;
+    background-color: #f0f0f0;
+}
+
+.quote-category {
+    font-weight: bold;
+}
+
+.quote-block {
+    color: #cc2727;
+}

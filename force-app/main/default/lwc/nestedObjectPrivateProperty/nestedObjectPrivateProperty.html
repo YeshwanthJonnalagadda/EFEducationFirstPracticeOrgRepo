@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title="Nested Object Private Property">
+        <div class="slds-grid">
+            <div class="slds-col">
+                <div class="slds-p-left_small">
+                    <p>{myDetails.name}</p>
+                    <p>{myDetails.age}</p>
+                    <p>{myDetails.gender}</p>
+                    <lightning-button 
+                        label = "Change Name"
+                        onclick = {clickHandler} 
+                    ></lightning-button>
+                </div>
+            </div>
+            <div class="slds-col">
+                <div class="slds-p-left_small">
+                    <p>{myTask}</p>
+                    <lightning-button 
+                        label = "Add Task"
+                        onclick = {myClickHandler} 
+                    ></lightning-button>
+                </div>
+            </div>
+        </div>
+    </lightning-card>
+</template>

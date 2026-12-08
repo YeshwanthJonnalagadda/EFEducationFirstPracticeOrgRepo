@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title='people' icon-name="standard:people">
+        <div>
+            <lightning-datatable key-field='id' data={people} columns={columns}>
+            </lightning-datatable>
+        </div>
+
+        <div>
+            <lightning-button variant="brand" label="Add Person" class="slds-m-left_x-small">
+            </lightning-button>
+        </div>
+
+    </lightning-card>
+
+    <div>
+        <p>Record Id: <strong>{recordId}</strong></p>
+        <p>Object Name: <strong>{objectApiName}</strong></p>
+    </div>
+
+</template>

@@ -1,0 +1,37 @@
+<template>
+    <p>Hello {greeting}!!!!!!!</p>
+    <div>
+        Account Overview
+    </div>
+    <p>This account is active.</p>
+    <div>
+        Welcome, Contact
+    </div>
+    <p>Review the details below</p>
+    <P>{firstName} {lastName}</P>
+    <P>{accountName}</P>
+    <p>{openCaseCount}</p>
+    <P>Stage: {stageName}</P>
+    <p>Rep: {repName} - {region}</p>
+
+    <div class="quote-container">
+        <div class="quote-category">
+            {category}
+        </div>
+        <div class="quote-block">
+            <p> {quote} </p>
+            <p> {author} </p>
+        </div>
+    </div>
+
+    <div>
+        <template for:each={people} for:item='person'>
+            <p key={person.id}>{person.name} age is {person.age}</p>
+        </template>
+    </div>
+
+    <template lwc:if={showText}>
+        <p>You can see this text</p>
+    </template>
+
+</template>
